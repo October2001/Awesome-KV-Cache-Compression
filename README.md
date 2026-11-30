@@ -359,6 +359,8 @@ This repository is constantly updating 🤗 ...
 
 6. [**Better Prompt Compression Without Multi-Layer Perceptrons.**](https://arxiv.org/abs/2501.06730) *Edouardo Honig, Andrew Lizarraga, Zijun Frank Zhang, Ying Nian Wu.* Arxiv 2025.
 
+7. [**Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals.**](https://arxiv.org/abs/2502.01025) *Roy Xie, Junlin Wang, Paul Rosu, Chunyuan Deng, Bolun Sun, Zihao Lin, Bhuwan Dhingra.* NeurIPS 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/ruoyuxie/when-to-stop)](https://github.com/ruoyuxie/when-to-stop)
+
 
 ### 7️⃣ Reuse
 
