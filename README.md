@@ -359,6 +359,8 @@ This repository is constantly updating 🤗 ...
 
 6. [**Better Prompt Compression Without Multi-Layer Perceptrons.**](https://arxiv.org/abs/2501.06730) *Edouardo Honig, Andrew Lizarraga, Zijun Frank Zhang, Ying Nian Wu.* Arxiv 2025.
 
+7. [**LatComm: Reusable Context Compression for Latent Communication between Large Language Models.**](https://arxiv.org/abs/2610.26840) *Huawei Lin, Jinting Liu, Tan Yu, Weijie Zhao.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/huawei-lin/LatComm)](https://github.com/huawei-lin/LatComm)
+
 
 ### 7️⃣ Reuse
 
