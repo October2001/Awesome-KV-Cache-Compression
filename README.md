@@ -235,6 +235,9 @@ This repository is constantly updating 🤗 ...
 
 96. [**RestoreKV: Recovering Full-Cache Behavior Under Aggressive Query-Agnostic KV Cache Eviction.**](https://arxiv.org/abs/2608.01247) *Changwoo Baek, Seungjun Shin, Kyeongbo Kong.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/cvsp-lab/RestoreKV)](https://github.com/cvsp-lab/RestoreKV)
 
+97. [**MOSAIC: Multi-Objective Search for Allocating Inference Cache Across LLM Decoder Layers.**](https://arxiv.org/abs/2610.25431) *Sravanth Kodavanti, Manjunath Arveti.* Arxiv 2026.
+
+98. [**Fathom: Per-Query Read Depth for Sparse Decoding over Offloaded KV Caches.**](https://arxiv.org/abs/2609.17652) *Vivek Kalyanarangan.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/vivekkalyanarangan30/fathom?style=social)](https://github.com/vivekkalyanarangan30/fathom)
 
 ### 2️⃣ Merging
 
@@ -342,8 +345,7 @@ This repository is constantly updating 🤗 ...
 
 18. [**PolarQuant: Quantizing KV Caches with Polar Transformation.**](https://arxiv.org/abs/2502.02617) *Insu Han, Praneeth Kacham, Amin Karbasi, Vahab Mirrokni, Amir Zandieh.* NeurIPS 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/ericshwu/PolarQuant)](https://github.com/ericshwu/PolarQuant)
 
-
-
+19. [**The FastPath Agentic Recipe: 50% More Agents and 60% More Throughput at Equal P90 Interactivity on Stock SGLang.**](https://doi.org/10.5281/zenodo.24457433) *Asghar Ali, Muthu Durai, Mohamed Hussain, Asif Ali.* Zenodo 2026.
 
 ### 6️⃣ Prompt Compression
 
@@ -359,7 +361,9 @@ This repository is constantly updating 🤗 ...
 
 6. [**Better Prompt Compression Without Multi-Layer Perceptrons.**](https://arxiv.org/abs/2501.06730) *Edouardo Honig, Andrew Lizarraga, Zijun Frank Zhang, Ying Nian Wu.* Arxiv 2025.
 
-7. [**LatComm: Reusable Context Compression for Latent Communication between Large Language Models.**](https://arxiv.org/abs/2610.26840) *Huawei Lin, Jinting Liu, Tan Yu, Weijie Zhao.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/huawei-lin/LatComm)](https://github.com/huawei-lin/LatComm)
+7. [**Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals.**](https://arxiv.org/abs/2502.01025) *Roy Xie, Junlin Wang, Paul Rosu, Chunyuan Deng, Bolun Sun, Zihao Lin, Bhuwan Dhingra.* NeurIPS 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/ruoyuxie/when-to-stop)](https://github.com/ruoyuxie/when-to-stop)
+
+8. [**LatComm: Reusable Context Compression for Latent Communication between Large Language Models.**](https://arxiv.org/abs/2610.26840) *Huawei Lin, Jinting Liu, Tan Yu, Weijie Zhao.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/huawei-lin/LatComm)](https://github.com/huawei-lin/LatComm)
 
 
 ### 7️⃣ Reuse
