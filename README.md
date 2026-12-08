@@ -30,6 +30,9 @@ This repository is constantly updating 🤗 ...
 3. [**KV Cache Store.**](https://kvcachestore.com/) [![Website](https://img.shields.io/badge/Website-kvcachestore.com-blue)](https://kvcachestore.com/)
 * Hosted KV-cache artifact registry plus an open-source Rust CLI. Precompute, verify, quantize, and share attention states across RAG and long-context prompts to cut prefill cost and latency.
 
+4. [**KVBytePack.**](https://github.com/mynotwo/kvbytepack) [![GitHub Repo stars](https://img.shields.io/github/stars/mynotwo/kvbytepack)](https://github.com/mynotwo/kvbytepack)
+* Zero-dependency prompt-cache divergence auditor/fixer plus a byte-exact 16-bit BF16/FP16 KV-tensor lossless codec (byte-plane Zstd) and serial offload ROI model ([technical report](https://github.com/mynotwo/kvbytepack/blob/main/paper/main.pdf)).
+
 ## 📷 Survey
 
 1. [**Keep the Cost Down: A Review on Methods to Optimize LLM' s KV-Cache Consumption.**](https://arxiv.org/abs/2407.18003) *Shi Luohe, Zhang Hongyi, Yao Yao, Li Zuchao, Zhao Hai.* COLM 2024. [![GitHub Repo stars](https://img.shields.io/github/stars/zcli-charlie/Awesome-KV-Cache)](https://github.com/zcli-charlie/Awesome-KV-Cache)
