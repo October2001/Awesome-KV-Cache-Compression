@@ -363,6 +363,8 @@ This repository is constantly updating 🤗 ...
 
 7. [**Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals.**](https://arxiv.org/abs/2502.01025) *Roy Xie, Junlin Wang, Paul Rosu, Chunyuan Deng, Bolun Sun, Zihao Lin, Bhuwan Dhingra.* NeurIPS 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/ruoyuxie/when-to-stop)](https://github.com/ruoyuxie/when-to-stop)
 
+8. [**LatComm: Reusable Context Compression for Latent Communication between Large Language Models.**](https://arxiv.org/abs/2610.26840) *Huawei Lin, Jinting Liu, Tan Yu, Weijie Zhao.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/huawei-lin/LatComm)](https://github.com/huawei-lin/LatComm)
+
 
 ### 7️⃣ Reuse
 
