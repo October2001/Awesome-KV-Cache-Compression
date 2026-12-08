@@ -334,8 +334,7 @@ This repository is constantly updating 🤗 ...
 
 13. [**BitDecoding: Unlocking Tensor Cores for Long-Context LLMs Decoding with Low-Bit KV Cache.**](https://arxiv.org/abs/2503.18773) *Dayou Du, Shijie Cao, Jianyi Cheng, Ting Cao, Mao Yang.* Arxiv 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/DD-DuDa/BitDecoding)](https://github.com/DD-DuDa/BitDecoding)
 
-14. [**TaDA: Training-free recipe for Decoding with Adaptive KV Cache Compression and Mean-centering.**](https://www.arxiv.org/abs/2506.04642) *Vinay Joshi, Pratik Prabhanjan Brahma, Zicheng Liu, Emad Barsoum
-.* ACL 2025 Industry Track.
+14. [**TaDA: Training-free recipe for Decoding with Adaptive KV Cache Compression and Mean-centering.**](https://www.arxiv.org/abs/2506.04642) *Vinay Joshi, Pratik Prabhanjan Brahma, Zicheng Liu, Emad Barsoum.* ACL 2025 Industry Track.
 
 15. [**TailorKV: A Hybrid Framework for Long-Context Inference via Tailored KV Cache Optimization.**](https://arxiv.org/abs/2505.19586) *Dingyu Yao, Bowen Shen, Zheng Lin, Wei Liu, Jian Luan, Bin Wang, Weiping Wang.* ACL 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/ydyhello/TailorKV)](https://github.com/ydyhello/TailorKV)
 
@@ -346,6 +345,8 @@ This repository is constantly updating 🤗 ...
 18. [**PolarQuant: Quantizing KV Caches with Polar Transformation.**](https://arxiv.org/abs/2502.02617) *Insu Han, Praneeth Kacham, Amin Karbasi, Vahab Mirrokni, Amir Zandieh.* NeurIPS 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/ericshwu/PolarQuant)](https://github.com/ericshwu/PolarQuant)
 
 19. [**The FastPath Agentic Recipe: 50% More Agents and 60% More Throughput at Equal P90 Interactivity on Stock SGLang.**](https://doi.org/10.5281/zenodo.24457433) *Asghar Ali, Muthu Durai, Mohamed Hussain, Asif Ali.* Zenodo 2026.
+
+20. [**SPECTRA: Pushing the KV Cache Beyond the 2-Bit Cliff via Spectral Transform Coding.**](https://arxiv.org/abs/2608.07915) *Jiamu Zhang, Liang Wu, Kelly Wan, Hanjie Chen, Liangjie Hong.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/nokia-applied-research/SPECTRA)](https://github.com/nokia-applied-research/SPECTRA)
 
 ### 6️⃣ Prompt Compression
 
