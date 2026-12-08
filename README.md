@@ -237,6 +237,7 @@ This repository is constantly updating 🤗 ...
 
 97. [**MOSAIC: Multi-Objective Search for Allocating Inference Cache Across LLM Decoder Layers.**](https://arxiv.org/abs/2610.25431) *Sravanth Kodavanti, Manjunath Arveti.* Arxiv 2026.
 
+98. [**Fathom: Per-Query Read Depth for Sparse Decoding over Offloaded KV Caches.**](https://arxiv.org/abs/2609.17652) *Vivek Kalyanarangan.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/vivekkalyanarangan30/fathom?style=social)](https://github.com/vivekkalyanarangan30/fathom)
 
 ### 2️⃣ Merging
 
