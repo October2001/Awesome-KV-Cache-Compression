@@ -283,6 +283,8 @@ This repository is constantly updating 🤗 ...
 
 9. [**Compressing KV Cache for Long-Context LLM Inference with Inter-Layer Attention Similarity.**](https://arxiv.org/abs/2412.02252) *Da Ma, Lu Chen, Situo Zhang, Yuxun Miao, Su Zhu, Zhi Chen, Hongshen Xu, Hanqi Li, Shuai Fan, Lei Pan, Kai Yu.* Arxiv 2024. 
 
+10. [**OmniKV: Dynamic Context Selection for Efficient Long-Context LLMs.**](https://openreview.net/forum?id=ulCAPXYXfa) *Jitai Hao, Yuke Zhu, Tian Wang, Jun Yu, Xin Xin, Bo Zheng, Zhaochun Ren, Sheng Guo.* ICLR 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/antgroup/OmniKV)](https://github.com/antgroup/OmniKV)
+
 ### 4️⃣ Low-Rank
 
 1. [**Fast Transformer Decoding: One Write-Head is All You Need.**](https://arxiv.org/abs/1911.02150) *Noam Shazeer.* Arxiv 2019.
@@ -347,6 +349,8 @@ This repository is constantly updating 🤗 ...
 19. [**The FastPath Agentic Recipe: 50% More Agents and 60% More Throughput at Equal P90 Interactivity on Stock SGLang.**](https://doi.org/10.5281/zenodo.24457433) *Asghar Ali, Muthu Durai, Mohamed Hussain, Asif Ali.* Zenodo 2026.
 
 20. [**SPECTRA: Pushing the KV Cache Beyond the 2-Bit Cliff via Spectral Transform Coding.**](https://arxiv.org/abs/2608.07915) *Jiamu Zhang, Liang Wu, Kelly Wan, Hanjie Chen, Liangjie Hong.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/nokia-applied-research/SPECTRA)](https://github.com/nokia-applied-research/SPECTRA)
+
+21. [**ResidualKV: Residual-Based KV Cache Compression for Efficient Long-Context Inference.**](https://arxiv.org/abs/2602.08005) *Jitai Hao, Qiang Huang, Yaowei Wang, Min Zhang, Jun Yu.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/CURRENTF/DeltaKV)](https://github.com/CURRENTF/DeltaKV)
 
 ### 6️⃣ Prompt Compression
 
