@@ -38,6 +38,8 @@ This repository is constantly updating 🤗 ...
    
 3. [**A Survey on Large Language Model Acceleration based on KV Cache Management.**](https://arxiv.org/abs/2412.19442) *Haoyang Li, Yiming Li, Anxin Tian, Tianhao Tang, Zhanchao Xu, Xuejia Chen, Nicole Hu, Wei Dong, Qing Li, Lei Chen.* Arxiv 2024. [![GitHub Repo stars](https://img.shields.io/github/stars/TreeAI-Lab/Awesome-KV-Cache-Management)](https://github.com/TreeAI-Lab/Awesome-KV-Cache-Management)
 
+4. [**Breaking the Memory Wall: A Survey of Key-Value (KV) Cache Compression for Efficient Large Language Model (LLM) Inference.**](https://doi.org/10.2139/ssrn.7273098) *Manpreet Singh, Yash Jajoo, Rohith Reddy Bellibatlu.* SSRN 2026.
+
 
 ## 🔍 Method
 
