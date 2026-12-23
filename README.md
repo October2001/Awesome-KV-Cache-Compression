@@ -239,6 +239,8 @@ This repository is constantly updating 🤗 ...
 
 98. [**Fathom: Per-Query Read Depth for Sparse Decoding over Offloaded KV Caches.**](https://arxiv.org/abs/2609.17652) *Vivek Kalyanarangan.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/vivekkalyanarangan30/fathom?style=social)](https://github.com/vivekkalyanarangan30/fathom)
 
+99. [**StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache.**](https://arxiv.org/abs/2612.35527) *Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian, Weihao Yu.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/iPPLab/StrideKV)](https://github.com/iPPLab/StrideKV)
+
 ### 2️⃣ Merging
 
 1. [**D2O: Dynamic Discriminative Operations for Efficient Generative Inference of Large Language Models.**](https://arxiv.org/abs/2406.13035) *Zhongwei Wan, Xinjian Wu, Yu Zhang, Yi Xin, Chaofan Tao, Zhihong Zhu, Xin Wang, Siqi Luo, Jing Xiong, Mi Zhang.* ICLR 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/AIoT-MLSys-Lab/d2o)](https://github.com/AIoT-MLSys-Lab/d2o)
