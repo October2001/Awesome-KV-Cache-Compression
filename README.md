@@ -283,6 +283,8 @@ This repository is constantly updating 🤗 ...
 
 9. [**Compressing KV Cache for Long-Context LLM Inference with Inter-Layer Attention Similarity.**](https://arxiv.org/abs/2412.02252) *Da Ma, Lu Chen, Situo Zhang, Yuxun Miao, Su Zhu, Zhi Chen, Hongshen Xu, Hanqi Li, Shuai Fan, Lei Pan, Kai Yu.* Arxiv 2024. 
 
+10. [**Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents.**](https://arxiv.org/abs/2611.39694) *Dehong Zheng, Tong Zhu, Yunkai Chai, Xiaoyang Chen, Zefeng He, Zhe Xu, Xuyang Hu, Xinyu Zhang, Zongliang Wu, Zhongzhi Zhang, Yun Luo, Yafu Li, Yu Cheng.* Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/ddshif/TALA)](https://github.com/ddshif/TALA)
+
 ### 4️⃣ Low-Rank
 
 1. [**Fast Transformer Decoding: One Write-Head is All You Need.**](https://arxiv.org/abs/1911.02150) *Noam Shazeer.* Arxiv 2019.
